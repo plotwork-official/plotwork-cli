@@ -1755,7 +1755,7 @@ var init_gitlab_component_release = __esm({
       project: "plotwork/plotwork-component",
       /** The component's name: its template is `templates/<name>.yml`. */
       component: "plotwork",
-      version: "0.1.4",
+      version: "0.1.5",
       published: true
     };
     GITLAB_COMPONENT_PATH = `gitlab.com/${GITLAB_COMPONENT_RELEASE.project}/${GITLAB_COMPONENT_RELEASE.component}`;
@@ -1829,7 +1829,7 @@ var init_mcp_release = __esm({
     "use strict";
     MCP_RELEASE = {
       packageName: "@buun_group/plotwork-mcp",
-      version: "0.12.0"
+      version: "0.13.1"
     };
   }
 });
@@ -210879,7 +210879,7 @@ var init_files2 = __esm({
 import { fileURLToPath as fileURLToPath2 } from "node:url";
 
 // package.json
-var package_default = { version: "0.11.0-beta.1" };
+var package_default = { version: "0.11.0" };
 
 // npm/package-config.json
 var package_config_default = {
